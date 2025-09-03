@@ -1,0 +1,138 @@
+html, body {
+  height: 100%;
+}
+
+.main {
+  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-body-font-size: 0.875rem;
+  --bs-body-font-weight: 400;
+  background-color: #e9e9e9;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+
+header {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+/* Content*/
+.main-container {
+  display: flex;
+  flex: 1;
+  transition: all 0.3s ease; /* Płynne przejście */
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 200px;
+  background-color: #f8f9fa;
+  transform: translateX(0); /* Początkowa pozycja */
+  transition: all 0.6s ease; /* Płynniejsze otwieranie */
+}
+
+.sidebar-hidden .sidebar {
+  width: 0;
+  transform: translateX(-400px);
+  overflow: hidden;
+}
+
+.sidebar a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.sidebar a:hover, .sidebar .active {
+  color: #fff;
+  background-color: #0c4781;
+  border-radius: 3px;
+}
+
+.sidebar .sidebar-header {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar .nav-link {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+}
+
+.sidebar .nav-link i {
+  margin-right: 10px;
+}
+
+/* Content wrapper */
+
+.content-wrapper {
+  flex-grow: 1; /* Rozszerza się automatycznie */
+  background-color: #e9e9e9;
+  padding: 20px;
+  transition: all 0.3s ease; /* Płynne przejście */
+}
+
+/* Footer */
+
+footer {
+  background-color: #f8f9fa;
+  padding: 0.5rem 0;
+  font-size: 0.75rem;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  margin-top: auto; /* Wypycha footer na dół strony */
+  overflow-y: auto;
+  z-index: 10;
+}
+
+footer .col-6.text-end {
+  display: flex; /* Włączenie Flexboxa */
+  align-items: center; /* Wyśrodkowanie w osi pionowej */
+  justify-content: flex-end; /* Wyrównanie elementów w osi poziomej do prawej */
+  height: 100%; /* Zapewnienie pełnej wysokości kolumny */
+}
+
+footer .list-inline {
+  margin-bottom: 0; /* Usuń ewentualne dolne marginesy listy */
+}
+
+footer a {
+  text-decoration: none;
+  color: #6c757d!important;
+}
+
+footer a:hover {
+  color: #363b41!important; /* Ciemniejszy kolor po najechaniu */
+  text-decoration: underline; /* Podkreślenie linku po najechaniu */
+}
+
+footer .row {
+  align-items: center; /* Wyrównanie tekstu w osi pionowej */
+  display: flex; /* Flexbox na poziomie wiersza */
+} 
+
+.camera-window {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1/1; /* Zachowuje proporcje kwadratu */
+}
+
+img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover; /* Zapewnia odpowiednie dopasowanie obrazu */
+  border-radius: 10px; /* Opcjonalnie zaokrąglone rogi */
+}

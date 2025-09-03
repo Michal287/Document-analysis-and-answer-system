@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block header %}
+<link rel="stylesheet" href="/static/css/chat.css">
+{% endblock %}
+
+{% block content %}
+<div class="chat-wrapper d-flex flex-column h-100">
+    <div id="chat-log" class="flex-grow-1 overflow-auto p-3">
+        <!-- Chat messages -->
+    </div>
+    <div class="input-group p-2">
+        <input type="text" id="user-input" class="form-control" placeholder="Napisz wiadomość...">
+        <button class="btn btn-primary" id="send-btn">Wyślij</button>
+    </div>
+</div>
+{% endblock %}
+
+{% block endloader %}
+<script src="/static/js/chat.js" type="text/javascript"></script>
+{% endblock %}

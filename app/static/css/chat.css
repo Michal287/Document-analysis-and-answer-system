@@ -1,0 +1,35 @@
+.chat-wrapper {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    height: 100%;
+    max-height: calc(100vh - 150px); /* wysokość z marginesem na navbar i footer */
+}
+
+.chat-msg.user {
+    text-align: right;
+    background-color: #d1ecf1;
+    color: #0c5460;
+    padding: 8px 12px;
+    border-radius: 15px;
+    margin-bottom: 8px;
+    max-width: 75%;
+    margin-left: auto;
+}
+
+.chat-msg.assistant {
+    text-align: left;
+    background-color: #e2e3e5;
+    color: #383d41;
+    padding: 8px 12px;
+    border-radius: 15px;
+    margin-bottom: 8px;
+    max-width: 75%;
+    margin-right: auto;
+}
+
+#chat-log pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: monospace;
+}

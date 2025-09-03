@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }}</title>
+
+    <!-- Bootsrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Fontawesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+    {% block header %} 
+    <!-- Tutaj wstawiana będzie treść specyficzna dla danego widoku -->
+    {% endblock %}
+</head>
+
+<body>
+
+    <div class="main">
+        <!-- Header nav-bar -->
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container-fluid">
+                    <a class="sidebar-toggle js-sidebar-toggle">
+                        <i class="fas fa-bars align-self-center"></i> <!-- Ikona hamburgera -->
+                    </a>
+        
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Strona główna</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Content container -->
+        <div class="main-container">
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <a href="{{ url_for('chat') }}" class="nav-link">
+                    <i class="bi bi-house-door"></i> Chat
+                </a>
+                <a href="{{ url_for('documents') }}" class="nav-link">
+                    <i class="bi bi-file-earmark-text"></i> Documents
+                </a>
+            </div>
+
+            <!-- Content -->
+            <div class="content-wrapper">
+                {% block content %} 
+                <!-- Tutaj wstawiana będzie treść specyficzna dla danego widoku -->
+                {% endblock %}
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer bg-light py-3">
+            <div class="container-fluid">
+                <div class="row text-muted">
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Custom JS -->
+    <script src="/static/js/base.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    {% block endloader %} 
+    {% endblock %}
+
+</body>
+
+</html>

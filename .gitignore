@@ -1,0 +1,7 @@
+.venv
+storage/
+__pycache__
+*.jpg
+*.pdf
+*.docx
+.env
